@@ -5,6 +5,7 @@ import {
   Outfit,
   Playfair_Display,
 } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -65,6 +66,7 @@ export default function RootLayout({
           <div className="absolute inset-0 bg-[#04140e]/25" />
         </div>
         <div className="relative z-10">{children}</div>
+        <SpeedInsights />
       </body>
     </html>
   );
